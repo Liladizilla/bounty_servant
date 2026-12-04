@@ -1484,7 +1484,35 @@
         "not_verified": 16813,
         "verified_paid_candidate": 201
       }
+    },
+    {
+      "average_score": 8.02,
+      "date": "2026-12-04",
+      "median_score": 7.0,
+      "new_first_seen_today": 230,
+      "score_distribution": {
+        "0_4": 3295,
+        "10_14": 4734,
+        "15_19": 1631,
+        "20_plus": 505,
+        "5_9": 7129
+      },
+      "status_counts": {
+        "accepted": 0,
+        "discovered": 17294,
+        "investigating": 0,
+        "paid": 0,
+        "proposal_ready": 0,
+        "submitted": 0
+      },
+      "tracked_opportunities": 17294,
+      "updated_at": "2026-12-04T03:43:45.746526+00:00",
+      "verification_counts": {
+        "needs_manual_review": 48,
+        "not_verified": 17044,
+        "verified_paid_candidate": 202
+      }
     }
   ],
-  "updated_at": "2026-12-03T01:17:57.332861+00:00"
+  "updated_at": "2026-12-04T03:43:45.746526+00:00"
 }
